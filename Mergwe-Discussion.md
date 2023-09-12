@@ -4,9 +4,23 @@
 
 **每星期上午 9:30-12:00 am**, 本学期开始于 **202年10月21日** 
 
-## 会议时间
+## 会议地点
 
-**每星期上午 9:30-12:00 am**, 本学期开始于 **202年10月21日** 
+**A座咖啡厅5楼，线上链接腾讯会议号：326-7442-6308
+
+
+
+
+## 历史报告
+链接：https://pan.baidu.com/s/1_6pzamuFw4R54zJmr6BO7w?pwd=merg 
+提取码：merg 
+
+
+> Aug. 31, students/postdocs sign for topics
+
+> Sept. 21, captain of topic 1 submits outlines.
+
+> Sept. 28, Series IV officially starts.
 
 via Hybrid mode (in-person and online). Below is the online meeting link:
 **TBD**
@@ -77,11 +91,4 @@ The major theme for this new semester is to systematically study and report on t
 
 
 
-## Key timelines for starting Series IV:
-
-> Aug. 31, students/postdocs sign for topics
-
-> Sept. 21, captain of topic 1 submits outlines.
-
-> Sept. 28, Series IV officially starts.
 
