@@ -1,15 +1,6 @@
 # 欢迎参加Merger讨论会! 
 
 
-
-* ### 活动介绍
-本学期的讨论主题是基于组内目前正在参与的司天项目和天体一体化项目，旨在系统的调研和报告相关研究的科研内容和科研项目。讨论的主题有：（1）时域巡天/后随观测；（2）引力波；（3）寄主星系；（4）暗夜保护。讨论的时间为每周五上午9:30-12:00（10月21日起）。每周三将群内发送本周报告提醒（报告内容+摘要），并在报告当天再次提醒。
-
-
-![image](https://github.com/Junjie-Jin/Merger/assets/103236324/d7456e11-420c-44cb-b047-c93d46258029)
-  * **Sign-In**. It is organized in Series. Roughly one series per year, 5-7 topics per series, and **3-8** presentations per topic. The topics are decided at least one month before the Series starts. We are currently in Series IV; you can find a record of past series from the sidebar. The topics proposed by the SOC-S for this series are (**please sign in your name together with email address by directly editing this page before 24:00 Sept. 7, 2023**):
-
-
 ## 会议时间
 
 **每星期上午 9:30-12:00 am**, 本学期开始于 **202年10月21日** 
@@ -24,6 +15,33 @@
 2. 提问+自由讨论[~5 mins]  
 
 
+* ### 本学期Topic介绍
+本学期的讨论主题是基于组内目前正在参与的司天项目和天体一体化项目，旨在系统的调研和报告相关研究的科研内容和科研项目。讨论的主题有：（1）时域巡天/后随观测；（2）引力波；（3）寄主星系；（4）暗夜保护。讨论的时间为每周五上午9:30-12:00（10月21日起）。每周三将群内发送本周报告提醒（报告内容+摘要），并在报告当天再次提醒。
+
+
+* ### 本学期报告流程
+1）选择感兴趣的报告内容，每组Topic限3～5人（先到先得），每位研究生需选择至少一个Topic。
+2）每组Topic自由选择一位小组长，负责组内报告内容的划分和题目摘要的收集，需在报告前两周将题目和摘要发送给何敏/金骏杰确认。
+3）组长负责每周三和周五的报告提醒
+
+* ### 本次统计：**请问截止时间2023/09/15之前，完成报名**
+（1）时域巡天/后随观测
+课题介绍：随着LSST、ZTF等大型巡天项目的展开，时域天文快速发展，大量暂现源的发现极大促进天文学的快速发展的同时，也带来了更多的问题和挑战。本课题旨在系统性的了解当前国内外大型巡天项目的进展，如：已开展和即将开展的巡天项目、巡天策略的制定、后随观测策略、网络统一调度等。
+成员：何敏、金骏杰
+
+（2）引力波
+课题介绍：
+成员：
+
+（3）寄主星系：
+课题介绍：星系作为环境因素，和黑洞演化、恒星形成过程密不可分，研究寄主星系可以帮助我们更好的了解天文事件背后的机制。比如活动星系核、TDE（恒星潮汐瓦解事件）、超新星等都有大量关于寄主星系的研究工作。寄主星系的研究方法也是多种多样的，比如：图像拟合分析，恒星形成率示踪，星族分析，光谱发射线吸收线拟合等。本课题旨在系统性的介绍寄主星系的各种研究方法以及这些方法如何帮助我们更好的理解天文事件背后的物理机制。
+成员金骏杰、陈勋浩、王北川
+
+（4）暗夜保护
+课题介绍：
+成员：
+
+
 ## 历史报告
 链接：https://pan.baidu.com/s/1_6pzamuFw4R54zJmr6BO7w?pwd=merg 
 提取码：merg 
@@ -31,51 +49,6 @@
 
 
 
-
-   1.  Topic 1----Euclid and Roman (Captain: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [Qifeng Huang](mailto:qfhuang@stu.pku.edu.cn), [Chao Ma](machao@pku.edu.cn); [Zezhong Liang](mailto:zezhongliang@pku.edu.cn), [Changhao Chen](mailto:cchen_louis@stu.pku.edu.cn), [Kohei Inayoshi](inayoshi0328@gmail.com))
-   2.  Topic 2----Rubin (LSST) (Captain: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [Xuchen Lin](mailto:linxc@pku.edu.cn), [Ruancun Li](mailto:liruancun@pku.edu.cn), [Yuxuan Pang](mailto:pyx_s2@pku.edu.cn), [Xingye Zhu](mailto:tonyzhu77@126.com), [Huimei Wang](mailto:wang_hm@pku.edu.cn))
-   3.  Topic 3----DESI (Captain: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [Shun Wang](mailto:s.wang@pku.edu.cn), [Siqi Liu](mailto:liusiqi_647@pku.edu.cn), [Shengxiu Sun](sxsun@stu.pku.edu.cn),[Gaocheng Yin](ygc@stu.pku.edu.cn), [Song Huang](shuang@tsinghua.edu.cn), [Zhiwei Pan](1901110222@pku.edu.cn), [Zijian Zhang](zijianzhang.kiaa@stu.pku.edu.cn))
-   4.  Topic 4----PFS (Captain: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [Song Huang](shuang@tsinghua.edu.cn), [Qinyue Fei](qyfei@pku.edu.cn), [Bingcheng Jin](bc.jin@stu.pku.edu.cn), [Weiyang Liu](liuweiyang@pku.edu.cn), [Fuxiang Xu](xufx@stu.pku.edu.cn), [Shuqi Fu](fushuqi@stu.pku.edu.cn))
-   5.  Topic 5----MOONS (Captain: [TBD](mailto:xxx@pku.edu.cn)) (Speakers:[Wen Sun](sunwen@stu.pku.edu.cn), [Cheqiu Lyu](lyucq@pku.edu.cn), [Zeyu Gao](zygao@stu.pku.edu.cn), [Yu-Chen Wang](mailto:ycwang-astro@stu.pku.edu.cn)
-
-  * Details:
-   1.  Topic 1----
-   2.  Topic 2----
-   3.  Topic 3----
-   4.  Topic 4----
-   5.  Topic 5----
-
-
-
-* ### Free Talk
-  * Interesting ideas/questions/tools/websites sharing
-  * The sharing does not have to be relevant to the topic review, but generally about the science of AGN and Galaxy.
-  * Attendees can volunteer to lead a free discussion about CSST and the major science topics.
-
-
-
-## Key Points
-
-1) The "AGN" and "Galaxy" oriented topics are no long separated into parallel sessions, but interleave with each other. The major goal is to enhance conversation between the two directions. 
-
-2) Each topic is presented by a team with a captain selected by team members. The captain of each week need to prepare their outline, titles and abstracts 2 weeks in advance and send them to the SOC-J members. The captain is expected to **collaborate closely with the SOC-J (who are experienced organizers), and discuss actively with the SOC-S in advance**, to ensure a fruitful session.
-
-3) We will emphasize the quality of the outline of each session to be given by the captain at the beginning of the session. This outline should be ~1 page in length (including figure) and needs be submitted with the abstracts by the captain. So that the SOC-S can better identify important but missing pieces. 
-
-4) SOC-J should help the group collaborate better and lead more discussions in order to enhance the logical relationship between each subtopic within a group. When giving a presentation, please follow and clearly show the logical structure.
-
-4) We expect more latest reference in a review. Captains should list some core reference with the submitted outlines.
-
-5) We encourage the junior students to ask whatever questions. Don't worry about the naive questions.
-
-6) The SOC-J needs to book a tencentmeeting room for their session, and will be responsible for sending the meeting room address to all participants.
- 
-[**CSST Summary**](https://github.com/CSSTsci/GalaxyAGN_science_discussion/wiki/CSST-Summary)
-
-### Responsibility
-* SOC-J: orgnize and host discussion, send email, screen recording, and edit github.
-
-* Captain: lead discussions within a group and write the outline.
 
 
 
