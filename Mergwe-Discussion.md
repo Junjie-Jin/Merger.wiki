@@ -1,8 +1,14 @@
-# Welcome to the Galaxy & AGN science discussion wiki! 
+# 欢迎参加Merger讨论会! 
 
-## Time of the discussion
+## 会议时间
 
-It happens **every Thursday 9:30-11:00 am**, starting from **Sept. 28, 2023** via Hybrid mode (in-person and online). Below is the online meeting link:
+**每星期上午 9:30-12:00 am**, 本学期开始于 **202年10月21日** 
+
+## 会议时间
+
+**每星期上午 9:30-12:00 am**, 本学期开始于 **202年10月21日** 
+
+via Hybrid mode (in-person and online). Below is the online meeting link:
 **TBD**
 
 The screen recordings can be found here:
